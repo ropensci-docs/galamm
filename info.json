@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "6d7113c62531aa67eac23e0a92f83bcc533f5d83",
+    "author": "Øystein Sørensen <oystein_sorensen@hotmail.com>",
+    "time": "2026-12-22T08:52:39Z",
+    "files": 5,
+    "merge": true,
+    "message": "Merge pull request #263 from jeis4wpi/main\n\ndocs: fix some typos"
+  },
+  "repo": "https://github.com/ropensci/galamm",
+  "pkg": "galamm",
+  "time": "2026-12-22T09:19:25Z"
+}
